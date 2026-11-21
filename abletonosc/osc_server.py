@@ -12,7 +12,7 @@ import traceback
 
 class OSCServer:
     def __init__(self,
-                 local_addr: Tuple[str, int] = ('0.0.0.0', OSC_LISTEN_PORT),
+                 local_addr: Tuple[str, int] = ('127.0.0.1', OSC_LISTEN_PORT),
                  remote_addr: Tuple[str, int] = ('127.0.0.1', OSC_RESPONSE_PORT)):
         """
         Class that handles OSC server responsibilities, including support for sending
@@ -24,8 +24,8 @@ class OSCServer:
 
         Args:
             local_addr: Local address and port to listen on.
-                        By default, binds to the wildcard address 0.0.0.0, which means listening on
-                        every available local IPv4 interface (including 127.0.0.1).
+                        By default, binds to 127.0.0.1 only (this fork, 2026-11-21): the wildcard
+                        0.0.0.0 exposed Live control to the LAN and Tailscale.
             remote_addr: Remote address to send replies to, by default. Can be overridden in send().
         """
 
