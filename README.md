@@ -483,6 +483,8 @@ Represents an instrument or effect.
 <details>
 <summary><b>Documentation</b>: Device API</summary>
 
+> 🤖 **machine-written** · human edit pending
+
 ### Device addressing
 
 `device_id` can be either:
@@ -535,6 +537,8 @@ For devices:
 
 
 ---
+
+> 🤖 **machine-written** · human edit pending
 
 ## Chain API
 
